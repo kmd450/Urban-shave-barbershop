@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#292a2d">
+  <title>Urban Shave Barbershop</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { background: #292a2d; color: #f2f2f2; font-family: Arial, Helvetica, sans-serif; }
+    a { color: inherit; }
+    .page { width: 90%; max-width: 1100px; margin: auto; }
+    header { text-align: center; padding: 65px 10px 55px; }
+    header small { font-size: 9px; letter-spacing: 3px; }
+    header h1 { font-size: clamp(25px, 5vw, 42px); letter-spacing: 5px; margin-top: 12px; }
+    header p { font-size: 10px; letter-spacing: 2px; margin-top: 10px; color: #aaa; }
+    .section { min-height: 450px; background: #1d1e21; margin: 45px 0 100px; padding: 35px; position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; box-shadow: 0 20px 50px rgba(0,0,0,.25); }
+    nav { position: absolute; top: 30px; right: 35px; display: flex; gap: 25px; }
+    nav a { color: #aaa; font-size: 9px; letter-spacing: 2px; text-decoration: none; }
+    nav a:hover { color: white; }
+    .logo { position: absolute; top: 25px; left: 25px; font-size: 14px; font-weight: bold; letter-spacing: 1px; line-height: 13px; }
+    .tag { color: #999; font-size: 10px; letter-spacing: 4px; margin-bottom: 15px; }
+    .hero h2 { font-size: clamp(42px, 9vw, 95px); letter-spacing: 3px; font-weight: 800; }
+    .hero p { font-size: 11px; color: #aaa; letter-spacing: 3px; margin: 15px 0 30px; }
+    .btn { display: inline-block; padding: 15px 30px; background: #292a2d; color: white; text-decoration: none; font-size: 10px; letter-spacing: 2px; border: 1px solid #555; transition: .3s; }
+    .btn:hover { background: #f2f2f2; color: #111; }
+    .side { position: absolute; bottom: 25px; right: 25px; color: #777; font-size: 9px; letter-spacing: 3px; writing-mode: vertical-rl; }
+    .number { position: absolute; bottom: 5px; left: -35px; color: #aaa; font-size: 15px; }
+    .section h2 { font-size: clamp(25px, 5vw, 40px); letter-spacing: 4px; margin-bottom: 25px; }
+    .section-description { color: #aaa; font-size: 12px; line-height: 2; max-width: 500px; }
+    .services { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; width: 100%; max-width: 650px; margin-top: 25px; }
+    .service { padding: 25px 15px; background: #252629; border: 1px solid #343539; }
+    .service h3 { font-size: 13px; letter-spacing: 2px; margin-bottom: 12px; }
+    .service p { color: #aaa; font-size: 12px; }
+    .barbers { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 25px; }
+    .barber { font-size: 13px; letter-spacing: 2px; padding: 15px; border-bottom: 1px solid #666; }
+    .contact { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; width: 100%; text-align: left; margin-top: 20px; }
+    .contact-info p { color: #aaa; font-size: 12px; line-height: 2.2; }
+    form input, form textarea { width: 100%; padding: 15px 5px; background: transparent; border: none; border-bottom: 1px solid #555; color: white; outline: none; margin-bottom: 10px; font-size: 12px; font-family: inherit; }
+    form textarea { resize: vertical; }
+    form button { margin-top: 15px; cursor: pointer; }
+    footer { text-align: center; padding: 30px 10px 70px; color: #aaa; }
+    footer h2 { font-size: 23px; letter-spacing: 3px; margin-top: 12px; color: #f2f2f2; }
+    @media (max-width: 600px) {
+      .section { padding: 75px 18px 45px; min-height: 420px; margin-bottom: 75px; }
+      nav { gap: 12px; right: 15px; top: 30px; }
+      nav a { font-size: 8px; }
+      .logo { left: 15px; top: 25px; }
+      .contact { grid-template-columns: 1fr; gap: 25px; }
+      .services { grid-template-columns: 1fr; }
+      .number { left: 0; bottom: -25px; }
+      .side { right: 12px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <small>BARBERSHOP WEBSITE</small>
+      <h1>URBAN SHAVE</h1>
+      <p>STYLE • PRECISION • CONFIDENCE</p>
+    </header>
+
+    <section class="section hero" id="home">
+      <div class="logo">URBAN<br>SHAVE</div>
+      <nav>
+        <a href="#services">SERVICES</a>
+        <a href="#team">OUR BARBERS</a>
+        <a href="#contact">CONTACT</a>
+      </nav>
+      <div class="tag">WELCOME TO</div>
+      <h2>URBAN<br>SHAVE</h2>
+      <p>BARBERSHOP &amp; GROOMING</p>
+      <a href="#services" class="btn">SEE SERVICES →</a>
+      <div class="side">SCROLL</div>
+      <span class="number">.01</span>
+    </section>
+
+    <section class="section" id="services">
+      <div class="logo">URBAN<br>SHAVE</div>
+      <nav><a href="#home">HOME</a><a href="#team">OUR BARBERS</a><a href="#contact">CONTACT</a></nav>
+      <div class="tag">WHAT WE OFFER</div>
+      <h2>OUR SERVICES</h2>
+      <p class="section-description">Professional grooming and quality service. Get the look you want at Urban Shave Barbershop.</p>
+      <div class="services">
+        <div class="service"><h3>ADULT HAIRCUT</h3><p>₦2,500</p></div>
+        <div class="service"><h3>KIDS HAIRCUT</h3><p>₦1,500</p></div>
+        <div class="service"><h3>FACIALS</h3><p>Ask us for pricing</p></div>
+        <div class="service"><h3>PEDICURE</h3><p>Ask us for pricing</p></div>
+        <div class="service"><h3>HAIR WASH</h3><p>Ask us for pricing</p></div>
+      </div>
+      <div class="side">SCROLL</div><span class="number">.02</span>
+    </section>
+
+    <section class="section" id="team">
+      <div class="logo">URBAN<br>SHAVE</div>
+      <nav><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#contact">CONTACT</a></nav>
+      <div class="tag">THE PEOPLE BEHIND THE CUT</div>
+      <h2>OUR BARBERS</h2>
+      <p class="section-description">Experienced hands. Attention to detail. Quality grooming every time.</p>
+      <div class="barbers">
+        <div class="barber">HUSAIN</div><div class="barber">BAKURA</div>
+        <div class="barber">DENNIS</div><div class="barber">BABANGIDA</div>
+      </div>
+      <div class="side">SCROLL</div><span class="number">.03</span>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="logo">URBAN<br>SHAVE</div>
+      <nav><a href="#home">HOME</a><a href="#services">SERVICES</a><a href="#team">OUR BARBERS</a></nav>
+      <div class="contact">
+        <div class="contact-info">
+          <div class="tag">GET IN TOUCH</div>
+          <h2>CONTACT</h2>
+          <p>Visit Urban Shave Barbershop for professional grooming.</p><br>
+          <p><strong>ADDRESS</strong><br>Near Cosmopolitan Assurance Plaza,<br>Shop No. 13 B.</p>
+          <p><strong>PHONE / WHATSAPP</strong><br>Contact the shop to book an appointment.</p>
+        </div>
+        <div>
+          <h2>MESSAGE US</h2>
+          <p class="section-description">The contact form needs an email service to receive messages. For now, contact the shop by phone or WhatsApp.</p>
+        </div>
+      </div>
+      <span class="number">.04</span>
+    </section>
+
+    <footer>
+      <small>THANK YOU FOR VISITING</small>
+      <h2>URBAN SHAVE</h2>
+      <p style="font-size:10px;margin-top:15px;">STYLE • PRECISION • CONFIDENCE</p>
+    </footer>
+  </div>
+</body>
+</html>
